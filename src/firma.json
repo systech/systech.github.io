@@ -1,0 +1,23 @@
+{
+  "@type": ["Organization", "LocalBusiness"],
+  "@id": "https://systech.ee/#firma",
+  "name": "Süsteemitehnika OÜ",
+  "legalName": "Süsteemitehnika OÜ",
+  "url": "https://systech.ee/",
+  "logo": "https://systech.ee/apple-touch-icon.png",
+  "image": "https://systech.ee/og.png",
+  "email": "systech@systech.ee",
+  "telephone": "+372 551 1773",
+  "vatID": "EE100929874",
+  "identifier": {"@type": "PropertyValue", "name": "Registrikood", "value": "11072801"},
+  "address": {"@type": "PostalAddress", "streetAddress": "Teaduspargi 9a", "postalCode": "12618", "addressLocality": "Tallinn", "addressCountry": "EE"},
+  "areaServed": ["Eesti", "Läti", "Leedu"],
+  "employee": [
+    {"@type": "Person", "name": "Gabriel Verilaskja", "telephone": "+372 507 3285", "knowsAbout": ["tootedisain", "mehaanika", "tootmisjoonised"]},
+    {"@type": "Person", "name": "Priit Aas", "telephone": "+372 551 1773", "knowsAbout": ["elektroonika", "elektriprojekteerimine", "PLC programmeerimine", "CODESYS"]}
+  ],
+  "knowsAbout": {
+    "et": ["tööstusautomaatika", "PLC programmeerimine", "automaatikakilbid", "valgustuse juhtimine", "DMX ja DALI valgustus", "LED-valgustite valmistamine", "UV-valgustus", "tootedisain", "mehaanika projekteerimine", "elektroonika projekteerimine"],
+    "en": ["industrial automation", "PLC programming", "control cabinets", "lighting control", "DMX and DALI lighting", "custom LED luminaires", "UV lighting", "product design", "mechanical design", "electronics design"]
+  }
+}

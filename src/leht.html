@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="[[et||en]]">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TIITEL}}</title>
+<meta name="description" content="{{KIRJELDUS}}">
+{{PEA}}
+<link rel="icon" href="{{JUUR}}favicon.ico" sizes="48x48">
+<link rel="icon" href="{{JUUR}}favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{JUUR}}apple-touch-icon.png">
+<link rel="preload" href="{{JUUR}}fondid/d-din-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{JUUR}}fondid/d-din-700.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+{{STIIL}}</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="polt" viewBox="0 0 22 22"><circle cx="11" cy="11" r="10.4" fill="#b4bab6" stroke="#717a76" stroke-width="1"/><path d="M11 5.2l5 2.9v5.8l-5 2.9-5-2.9V8.1z" fill="#59625e"/></symbol>
+</svg>
+
+<main class="plaat{{KLASS}}">
+  <svg class="maandus" viewBox="0 0 160 200" aria-hidden="true">
+    <g fill="none">
+      <path d="M112 -90V-2C112 38 28 20 28 62V72" stroke="#1c6a27" stroke-width="13"/>
+      <path d="M112 -90V-2C112 38 28 20 28 62V72" stroke="var(--roheline)" stroke-width="11"/>
+      <path d="M112 -90V-2C112 38 28 20 28 62V72" stroke="var(--kollane)" stroke-width="4.5"/>
+      <path d="M21.5 64h13v18h-13z" fill="#9aa29e" stroke="#717a76"/><path d="M21.5 70h13M21.5 75h13" stroke="#717a76"/>
+      <circle cx="28" cy="112" r="19" fill="#aeb5b1" stroke="#717a76"/>
+      <path d="M22 81h12l5 16H17z" fill="#aeb5b1" stroke="#717a76"/><path d="M22.5 82h11l4 14H18.5z" fill="#aeb5b1"/>
+      <svg x="16" y="100" width="24" height="24"><use href="#polt"/></svg>
+      <g class="mark" transform="translate(70 112)" stroke="var(--tint)" stroke-width="1.7"><circle r="12.5"/><path d="M0 -8.5V0M-7 0H7M-4.5 3.6H4.5M-2 7.2H2"/></g>
+    </g>
+  </svg>
+  <svg class="polt p2" aria-hidden="true"><use href="#polt"/></svg>
+  <svg class="polt p3" aria-hidden="true"><use href="#polt"/></svg>
+  <svg class="polt p4" aria-hidden="true"><use href="#polt"/></svg>
+  <header class="pais"><p class="nimi">{{NIMI}}</p><a class="keel" href="{{TEINE}}" lang="[[en||et]]" hreflang="[[en||et]]" aria-label="[[English||Eesti keeles]]"><span class="pikk">[[English||Eesti keeles]]</span><span class="luhi">[[EN||ET]]</span></a></header>
+
+{{SISU}}
+  <dl class="andmed">
+    <div><dt hidden>[[Aadress||Address]]</dt><dd>Teaduspargi 9a, 12618&nbsp;Tallinn[[||, Estonia]]</dd></div>
+    <div><dt hidden>[[E-post||E-mail]]</dt><dd><a href="mailto:systech@systech.ee">systech@systech.ee</a></dd></div>
+    <div><dt>[[Registrikood||Registry code]]</dt><dd>11072801</dd></div>
+    <div><dt>[[KMKR||VAT number]]</dt><dd>EE100929874</dd></div>
+  </dl>
+</main>
+
+<nav class="liin" id="uudised" aria-label="[[Uudised||News]]">
+  <div class="siin"></div><div class="kett"></div>
+{{PANEELID}}
+  <div class="ajam"><svg viewBox="0 0 118 50" aria-hidden="true"><g stroke="var(--tint)" stroke-width="2" stroke-linejoin="round"><path d="M30 6h42v32H30z" fill="var(--kollane)"/><path d="M38 12v20M45 12v20M52 12v20M59 12v20" stroke-width="1.3"/><path d="M72 3h44v40a4 4 0 0 1-4 4H76a4 4 0 0 1-4-4z" fill="var(--kollane)"/><g id="hammas" transform="translate(16 28)"><circle r="13" fill="var(--teras)"/><path d="M0-9V9M-9 0H9" fill="none"/><circle r="4" fill="var(--tint)"/></g></g></svg><button class="stopp" type="button" aria-label="[[Peata uudiste liin||Stop the news line]]" data-teine="[[Käivita uudiste liin||Start the news line]]"></button></div>
+</nav>
+
+<script>
+{{SKRIPT}}
+</script>
+</body>
+</html>
