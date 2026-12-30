@@ -4,8 +4,9 @@ en: exo-electric-scooter
 aeg: 2013-04
 avaldatud: 2026-12-30
 otsing: Exo, Eestis loodud elektriroller | Exo, an electric scooter created in Estonia
-pilt: exo-poorded.jpg | Joonis: valguspunkti jälg 1/25 sekundi jooksul, rummumootoril lühike kaar, Exo mootoril mitu täisringi | Drawing: the trail of a light point during 1/25 of a second, a short arc on a hub motor, several full circles on the Exo motor
-fookus: 50 50
+pilt: exo-tookojas.jpg | Exo elektriroller töökojas külili põrandal, juhtplokk lahti | Exo electric scooter on its side on the workshop floor, controller open
+fookus: 42 45
+lisa: exo-poorded.jpg | Üks valguspunkt kummalgi mootoril sama 1/25 sekundi jooksul: vasakul tavaline rummumootor, paremal Exo oma | One point of light on each motor during the same 1/25 of a second: an ordinary hub motor on the left, the Exo’s on the right
 meie: disain, kere, mootori juhtplokk | design, body, motor controller
 ---
 # Exo, elektriroller alumiiniumkerega
@@ -16,7 +17,7 @@ meie: disain, kere, mootori juhtplokk | design, body, motor controller
 
 Raami asemel kannab kõike alumiiniumkere. Mootor teeb 5000 pööret minutis, tavaline rummumootor paarsada, ja vajas seepärast oma juhtplokki. Selle tegi Priit koos kaaslastega.
 
-Joonisel on kummalgi mootoril üks valguspunkt, mõlemad sama 1/25 sekundi jooksul.
+Pildil on Exo töökojas külili, juhtplokk lahti.
 
 Exot tootis Favor AS Maardus.
 
@@ -28,6 +29,6 @@ At the start of 2013 Gabriel had three months to draw a new electric scooter. In
 
 Instead of a frame, an aluminium body carries everything. The motor turns at 5000 rpm, an ordinary hub motor at a couple of hundred, so it needed a controller of its own. Priit built it with colleagues.
 
-The drawing shows one point of light on each motor during the same 1/25 of a second.
+In the photo an Exo lies on its side in the workshop, its controller open.
 
 The Exo was made by Favor AS in Maardu.
