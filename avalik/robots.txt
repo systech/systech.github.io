@@ -1,0 +1,5 @@
+# Kõik otsingumootorid ja tehisarud on oodatud. / All search engines and AI crawlers are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://systech.ee/sitemap.xml
